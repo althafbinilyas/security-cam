@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+known_faces/
+unknown_logs/
+detections.db
+yolo11n.pt
